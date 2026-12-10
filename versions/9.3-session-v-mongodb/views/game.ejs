@@ -1,0 +1,19 @@
+<% layout('./layout/page.ejs') %>
+<div class="game-detail">
+  <div class="detail-head">
+    <p class="eyebrow">СТРАНИЦА ИГРЫ</p>
+    <h1><%= title %></h1>
+    <h2 class="detail-subtitle"><%= desc %></h2>
+  </div>
+  <div class="detail-media">
+    <img src="<%= picture %>" alt="<%= title %>" width="460" height="215">
+  </div>
+  <div class="detail-copy">
+    <% if (typeof genre !== "undefined" && genre) { %><p class="eyebrow"><%= genre %> · <%= year %></p><% } %>
+    <% if (typeof detail !== "undefined" && detail) { %><p><%= detail %></p><% } %>
+    <% if (typeof facts !== "undefined" && facts && facts.length) { %>
+    <ul class="detail-facts"><% facts.forEach(function (fact) { %><li><%= fact %></li><% }); %></ul>
+    <% } %>
+    <a class="cta-button cta-primary" href="/#games">Вернуться в игротеку <span>↗</span></a>
+  </div>
+</div>
