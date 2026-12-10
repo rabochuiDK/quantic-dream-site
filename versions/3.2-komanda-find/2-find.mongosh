@@ -1,0 +1,15 @@
+// Пункт find — команды для консоли Mongo (mongosh).
+// Запуск: tools\mongosh\bin\mongosh.exe "mongodb://127.0.0.1:27017/learn"
+
+use learn
+
+db.games.find({color: "black", weight: {$gt: 700}})
+db.games.find({color: {$ne: "black"}, weight: {$gte: 701}})
+db.games.find({vampires: {$exists: false}})
+db.games.find({color: "white", weight: {$lt: 500}})
+db.games.find({weight: {$ne: 600}}).count()
+db.games.find({color: "black", $or: [{loves: "watermelon"}, {weight: {$gt: 900}}]})
+db.games.find({$or: [{loves: "apple"}, {loves: "carrot"}]}).count()
+db.games.find({$nor: [{loves: "apple"}, {loves: "carrot"}]})
+db.games.find({$or: [{loves: "grape"}, {loves: "lemon"}]})
+db.games.find({$or: [{loves: "apple"}, {vampires: {$gte: 63}}]})

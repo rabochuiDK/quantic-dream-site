@@ -1,0 +1,12 @@
+{
+  "name": "quantic-dream-3.2-komanda-find",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node run.mjs"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}
