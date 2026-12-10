@@ -1,0 +1,16 @@
+// Пункт exercises — команды для консоли Mongo (mongosh).
+// Запуск: tools\mongosh\bin\mongosh.exe "mongodb://127.0.0.1:27017/learn"
+
+use learn
+
+db.games.updateOne({name: "Roodles"}, {$inc: {weight: -10}})
+db.games.updateOne({name: "Kenny"}, {$set: {weight: 603}})
+db.games.find({color: "black", weight: {$gt: 500}})
+db.games.find().sort({vampires: -1})
+db.games.find({name: "Pilot"})
+db.games.updateOne({name: "Pilot"}, {$pull: {loves: "apple"}})
+db.games.find({color: "white", weight: {$lt: 500}})
+db.games.updateOne({name: "Pilot"}, {$inc: {vampires: 2}})
+db.games.updateOne({name: "Roodles"}, {$inc: {weight: -10}})
+db.games.find({color: "white", weight: {$gt: 500}})
+db.games.find({$or: [{loves: "apple"}, {vampires: {$gte: 63}}]})
