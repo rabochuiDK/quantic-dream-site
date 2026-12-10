@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/stylesheets/templatemo-electric-xtra.css">
+    <link rel="stylesheet" href="/stylesheets/cdpr.css">
+    <link rel="stylesheet" href="/stylesheets/qd-project.css">
+  </head>
+  <body>
+    <div class="grid-bg" aria-hidden="true"></div>
+    <section class="section" style="padding-top:80px">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">СТАРТОВЫЙ ПРОЕКТ EXPRESS</p>
+          <h2><%= title %></h2>
+        </div>
+        <p>Шаблон EJS и сравнение экранированного и неэкранированного вывода.</p>
+      </div>
+      <p style="color:#aeb6c3">Экранированный вывод: &lt;%= title %&gt; → <span class="code-chip"><%= "<h1>Express</h1>" %></span></p>
+      <p style="color:#aeb6c3">Неэкранированный вывод: &lt;%- title %&gt; → <%- "<h1>Express</h1>" %></p>
+    </section>
+  </body>
+</html>
