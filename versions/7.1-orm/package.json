@@ -1,0 +1,13 @@
+{
+  "name": "quantic-dream-7.1-orm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quantic Dream — ORM Mongoose",
+  "scripts": {
+    "start": "node testMongoose.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.9.2",
+    "mongodb": "^6.12.0"
+  }
+}
