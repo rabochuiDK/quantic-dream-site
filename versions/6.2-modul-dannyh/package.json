@@ -1,0 +1,12 @@
+{
+  "name": "quantic-dream-6.2-modul-dannyh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quantic Dream — Создание модуля данных",
+  "scripts": {
+    "start": "node createDB.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}
