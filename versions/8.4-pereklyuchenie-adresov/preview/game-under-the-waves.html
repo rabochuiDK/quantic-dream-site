@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a0c10">
+  <meta name="description" content="Игры QUANTIC DREAM: Detroit, Beyond: Two Souls, Heavy Rain и Fahrenheit. Истории, галерея и учебный проект на JavaScript.">
+  <title>Under the Waves — Quantic Dream</title>
+  <link rel="stylesheet" href="../public/stylesheets/templatemo-electric-xtra.css">
+  <link rel="stylesheet" href="../public/stylesheets/cdpr.css">
+  <link rel="stylesheet" href="../public/stylesheets/qd-project.css">
+</head>
+<body>
+  <a class="skip-link" href="#games">Перейти к играм</a>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div id="particles" aria-hidden="true"></div>
+
+  <nav id="navbar" aria-label="Главное меню">
+    <div class="nav-container">
+      <a href="/#home" class="logo-link" aria-label="QUANTIC DREAM - к началу">
+        <img src="../public/images/qd-logo.png" width="150" height="63" alt="QUANTIC DREAM">
+        <span class="fan-label">МИРЫ И ИСТОРИИ<br><small>ФАНАТСКИЙ ПРОЕКТ</small></span>
+      </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-link" href="#worlds">Вселенные</a></li>
+          <li><a class="nav-link" href="#games">Игры</a></li>
+          <li><a class="nav-link" href="#gallery">Обложки</a></li>
+          <li><a class="nav-link" href="#screenshots">Скриншоты</a></li>
+          <li><a class="nav-link" href="#about">О студии</a></li>
+        </ul>
+      <a class="nav-explore" href="/#games">Выбрать историю <span>↗</span></a>
+      <div class="account-actions"><a class="account-login" href="index.html">Войти</a></div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main>
+
+<div class="game-detail">
+  <div class="detail-head">
+    <p class="eyebrow">СТРАНИЦА ИГРЫ</p>
+    <h1>Under the Waves</h1>
+    <h2 class="detail-subtitle">Погружение в глубины Северного моря становится путешествием сквозь одиночество, память и личные переживания.</h2>
+  </div>
+  <div class="detail-media">
+    <img src="../public/images/underwaves.jpg" alt="Under the Waves" width="460" height="215">
+  </div>
+  <div class="detail-copy">
+    <p class="eyebrow">Атмосферное приключение · 2023</p>
+    <p>Исследуй морское дно, выполняй задания и постепенно раскрывай эмоциональную историю Стэна.</p>
+    
+    <ul class="detail-facts"><li>Северное море</li><li>Исследование под водой</li><li>История о переживаниях</li></ul>
+    
+    <a class="cta-button cta-primary" href="/#games">Вернуться в игротеку <span>↗</span></a>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <img src="../public/images/qd-logo.png" width="125" height="52" alt="QUANTIC DREAM">
+      <p>Истории, которые остаются с тобой.</p>
+    </div>
+    <div>
+      <p>Учебный фанатский проект · 2026</p>
+      <p>Игры и изображения © QUANTIC DREAM и их правообладатели.</p>
+      <p>Дизайн на основе <a href="https://templatemo.com/tm-596-electric-xtra" target="_blank" rel="noopener">Electric Xtra / TemplateMo ↗</a></p>
+    </div>
+    <a class="back-top" href="/#home" aria-label="Вернуться к началу">↑</a>
+  </footer>
+
+  <dialog id="gameDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" aria-label="Закрыть описание">✕</button>
+    <img id="dialogImage" alt="">
+    <div class="dialog-copy">
+      <span class="eyebrow" id="dialogTag"></span>
+      <h2 id="dialogTitle"></h2>
+      <h3 id="dialogSubtitle"></h3>
+      <p id="dialogText"></p>
+      <p id="dialogDetail"></p>
+      <ul id="dialogFacts"></ul>
+    </div>
+  </dialog>
+  <dialog id="imageDialog" aria-labelledby="imageCaption">
+    <button class="dialog-close" aria-label="Закрыть изображение">✕</button>
+    <img id="largeImage" alt="">
+    <p id="imageCaption"></p>
+  </dialog>
+
+  <script src="../public/javascripts/games.js"></script>
+  <script>
+    // Данные игр из games.js доступны диалогу как window.QD_GAMES.
+    window.QD_GAMES = typeof games !== "undefined" ? games : [];
+  </script>
+  <script src="../public/javascripts/cdpr.js"></script>
+<div style="position:fixed;left:12px;bottom:12px;z-index:99;background:#0b0f17;border:1px solid #55d9ff55;color:#9fe7ff;font:11px/1.5 Segoe UI,Arial,sans-serif;padding:7px 11px;border-radius:3px">Статичный снимок версии 8.4</div>
+</body>
+</html>
