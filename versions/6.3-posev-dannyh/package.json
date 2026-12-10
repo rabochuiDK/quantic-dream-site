@@ -1,0 +1,12 @@
+{
+  "name": "quantic-dream-6.3-posev-dannyh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quantic Dream — Посев данных приложения",
+  "scripts": {
+    "start": "node createDB.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}
