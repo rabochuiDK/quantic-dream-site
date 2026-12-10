@@ -1,0 +1,27 @@
+<% layout('./layout/page.ejs') %>
+<section class="section">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">ДОСТУП К ИСТОРИЯМ</p>
+      <h2>Регистрация и <em>вход.</em></h2>
+    </div>
+    <p>Введите имя и пароль. Если такого пользователя нет — он будет создан,<br>и ты сразу попадёшь на главную.</p>
+  </div>
+  <div class="auth-panel">
+    <form class="auth-form" action="/logreg" method="post">
+      <div class="auth-field">
+        <label for="username">Имя пользователя</label>
+        <input id="username" name="username" type="text" placeholder="Например, Connor" required autocomplete="username">
+      </div>
+      <div class="auth-field">
+        <label for="password">Пароль</label>
+        <input id="password" name="password" type="password" placeholder="Пароль" required autocomplete="current-password">
+      </div>
+      <% if (typeof error !== "undefined" && error) { %>
+      <div class="alert alert-danger"><%= error %></div>
+      <% } %>
+      <button class="cta-button cta-primary" type="submit">Войти <span>↗</span></button>
+    </form>
+    <p class="source-note">Пароль хранится в базе только как хеш с солью — открытого пароля в базе нет.</p>
+  </div>
+</section>
