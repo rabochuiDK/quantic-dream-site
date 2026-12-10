@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a0c10">
+  <meta name="description" content="Игры QUANTIC DREAM: Detroit, Beyond: Two Souls, Heavy Rain и Fahrenheit. Истории, галерея и учебный проект на JavaScript.">
+  <title>Heavy Rain — Quantic Dream</title>
+  <link rel="stylesheet" href="../stylesheets/templatemo-electric-xtra.css">
+  <link rel="stylesheet" href="../stylesheets/cdpr.css">
+  <link rel="stylesheet" href="../stylesheets/qd-project.css">
+</head>
+<body>
+  <a class="skip-link" href="#games">Перейти к играм</a>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div id="particles" aria-hidden="true"></div>
+
+  <nav id="navbar" aria-label="Главное меню">
+    <div class="nav-container">
+      <a href="../index.html#home" class="logo-link" aria-label="QUANTIC DREAM - к началу">
+        <img src="../images/qd-logo.png" width="150" height="63" alt="QUANTIC DREAM">
+        <span class="fan-label">МИРЫ И ИСТОРИИ<br><small>ФАНАТСКИЙ ПРОЕКТ</small></span>
+      </a>
+        <ul class="nav-links" id="navLinks">
+          
+          <li><a class="nav-link" href="../games/fahrenheit.html">Fahrenheit: Indigo Prophecy</a></li>
+          
+          <li><a class="nav-link" href="../games/heavyr.html">Heavy Rain</a></li>
+          
+          <li><a class="nav-link" href="../games/beyond.html">Beyond: Two Souls</a></li>
+          
+          <li><a class="nav-link" href="../games/detroit.html">Detroit: Become Human</a></li>
+          
+          <li><a class="nav-link" href="../games/waves.html">Under the Waves</a></li>
+          
+        </ul>
+      <a class="nav-explore" href="../index.html#games">Выбрать историю <span>↗</span></a>
+      <div class="account-actions">
+        
+        <span class="account-name">guest</span>
+        <form action="/logout" method="post"><button type="submit" class="account-logout">Выйти</button></form>
+        
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main><div class="static-note">Статичная версия для GitHub Pages: вход, счётчик и база данных работают в запущенном приложении (<code>npm start</code>).</div>
+
+<div class="game-detail">
+  <div class="detail-head">
+    <p class="eyebrow">СТРАНИЦА ИГРЫ</p>
+    <h1>Heavy Rain</h1>
+    <h2 class="detail-subtitle">Четыре героя пытаются раскрыть тайну Убийцы Оригами. Время ограничено, а каждое решение может изменить расследование.</h2>
+  </div>
+  <div class="detail-media">
+    <img src="../images/heavyrain.jpg" alt="Heavy Rain" width="460" height="215">
+  </div>
+  <div class="detail-copy">
+    <p class="eyebrow">Психологический триллер · 2010</p>
+    <p>Кинематографичный триллер, в котором важны наблюдательность, время и непростые решения.</p>
+    
+    <ul class="detail-facts"><li>Детективная история</li><li>Четыре игровых персонажа</li><li>Множество развилок</li></ul>
+    
+    <a class="cta-button cta-primary" href="../index.html#games">Вернуться в игротеку <span>↗</span></a>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <img src="../images/qd-logo.png" width="125" height="52" alt="QUANTIC DREAM">
+      <p>Истории, которые остаются с тобой.</p>
+    </div>
+    <div>
+      <p>Учебный фанатский проект · 2026</p>
+      <p>Игры и изображения © QUANTIC DREAM и их правообладатели.</p>
+      <p>Дизайн на основе <a href="https://templatemo.com/tm-596-electric-xtra" target="_blank" rel="noopener">Electric Xtra / TemplateMo ↗</a></p>
+    </div>
+    <a class="back-top" href="../index.html#home" aria-label="Вернуться к началу">↑</a>
+  </footer>
+
+  <dialog id="gameDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" aria-label="Закрыть описание">✕</button>
+    <img id="dialogImage" alt="">
+    <div class="dialog-copy">
+      <span class="eyebrow" id="dialogTag"></span>
+      <h2 id="dialogTitle"></h2>
+      <h3 id="dialogSubtitle"></h3>
+      <p id="dialogText"></p>
+      <p id="dialogDetail"></p>
+      <ul id="dialogFacts"></ul>
+    </div>
+  </dialog>
+  <dialog id="imageDialog" aria-labelledby="imageCaption">
+    <button class="dialog-close" aria-label="Закрыть изображение">✕</button>
+    <img id="largeImage" alt="">
+    <p id="imageCaption"></p>
+  </dialog>
+
+  <script src="../javascripts/games.js"></script>
+  <script>
+    // Данные игр из games.js доступны диалогу как window.QD_GAMES.
+    window.QD_GAMES = typeof games !== "undefined" ? games : [];
+  </script>
+  <script src="../javascripts/cdpr.js"></script>
+</body>
+</html>
