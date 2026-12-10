@@ -1,0 +1,12 @@
+{
+  "name": "quantic-dream-6.1-podklyuchenie-bazy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quantic Dream — Подключение базы данных",
+  "scripts": {
+    "start": "node createDB.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}
