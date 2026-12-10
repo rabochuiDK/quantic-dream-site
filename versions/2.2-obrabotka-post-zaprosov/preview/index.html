@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Форма</title>
+  <link rel="stylesheet" href="../public/stylesheets/templatemo-electric-xtra.css">
+  <link rel="stylesheet" href="../public/stylesheets/cdpr.css">
+  <link rel="stylesheet" href="../public/stylesheets/qd-project.css">
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <section class="section" style="padding-top:80px">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">ПУНКТ 2.2 · POST-ЗАПРОС</p>
+        <h2>Форма для отправки <em>данных.</em></h2>
+      </div>
+      <p>Введите текст и нажмите кнопку — сервер вернёт то, что получил.</p>
+    </div>
+    <div class="auth-panel">
+      <form class="auth-form" action="/submit_result" method="post">
+        <div class="auth-field">
+          <label for="text">Текст</label>
+          <textarea id="text" name="text" rows="6" placeholder="Введите текст и нажмите кнопку"></textarea>
+        </div>
+        <button class="cta-button cta-primary" type="submit">Отправить данные на сервер <span>↗</span></button>
+      </form>
+    </div>
+  </section>
+<div style="position:fixed;left:12px;bottom:12px;z-index:99;background:#0b0f17;border:1px solid #55d9ff55;color:#9fe7ff;font:11px/1.5 Segoe UI,Arial,sans-serif;padding:7px 11px;border-radius:3px">Статичный снимок версии 2.2</div>
+</body>
+</html>

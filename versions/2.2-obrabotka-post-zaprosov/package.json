@@ -1,0 +1,21 @@
+{
+  "name": "quantic-dream-2.2-obrabotka-post-zaprosov",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quantic Dream — Обработка POST-запросов",
+  "main": "app.js",
+  "scripts": {
+    "start": "node ./bin/www",
+    "dev": "node --watch ./bin/www",
+    "db:seed": "node ./createDB.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "debug": "^4.3.7",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "http-errors": "^2.0.0",
+    "morgan": "^1.10.0",
+    "body-parser": "^1.20.3"
+  }
+}
