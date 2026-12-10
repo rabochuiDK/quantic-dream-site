@@ -1,0 +1,12 @@
+// Пункт update — команды для консоли Mongo (mongosh).
+// Запуск: tools\mongosh\bin\mongosh.exe "mongodb://127.0.0.1:27017/learn"
+
+use learn
+
+db.games.updateOne({name: "Roodles"}, {$inc: {weight: -10}})
+db.games.updateOne({name: "Pilot"}, {$inc: {vampires: 2}})
+db.games.updateOne({name: "Aurora"}, {$push: {loves: "sugar"}})
+db.games.updateOne({name: "Aurora"}, {$set: {vaccinated: true}})
+db.games.find({vaccinated: true})
+db.games.updateOne({name: "Dunx"}, {$pull: {loves: "grape"}})
+db.games.updateOne({name: "Aurora"}, {$mul: {weight: 2}})
