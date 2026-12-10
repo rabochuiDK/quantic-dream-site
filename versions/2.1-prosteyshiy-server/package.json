@@ -1,0 +1,15 @@
+{
+  "name": "quantic-dream-2.1-prosteyshiy-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quantic Dream — Простейший сервер на Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node ./bin/www",
+    "dev": "node --watch ./bin/www",
+    "db:seed": "node ./createDB.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
