@@ -1,0 +1,23 @@
+# Зависимости
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# Среда
+.env
+.env.local
+
+# База данных (лежит вне репозитория: tools/ рядом с папкой проекта)
+tools/data/
+
+# Логи проверок
+tests/.logs/
+
+# Временные файлы
+.tmp/
+.shots/
+.DS_Store
+Thumbs.db
+
+.branches/
+.tools/

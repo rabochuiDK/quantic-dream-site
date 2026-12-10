@@ -1,0 +1,30 @@
+{
+  "name": "quantic-dream-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учебный проект по пособию: версии сайта Quantic Dream на Express, MongoDB, Mongoose, EJS",
+  "scripts": {
+    "start": "npm --prefix final start",
+    "db:start": "node ./tools/db-start.js",
+    "db:stop": "node ./tools/db-stop.js",
+    "db:seed": "node ./tools/db-seed.js",
+    "build": "node ./builder/build-all.js",
+    "build:fast": "node ./builder/build-all.js --no-test",
+    "check": "node ./tests/smoke.js",
+    "test:final": "node ./tests/final.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "connect-mongo": "^5.1.0",
+    "cookie-parser": "^1.4.7",
+    "debug": "^4.3.7",
+    "ejs": "^3.1.10",
+    "ejs-locals": "^1.0.2",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "http-errors": "^2.0.0",
+    "mongodb": "^6.12.0",
+    "mongoose": "^8.9.2",
+    "morgan": "^1.10.0"
+  }
+}
