@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a0c10">
+  <meta name="description" content="Игры QUANTIC DREAM: Detroit, Beyond: Two Souls, Heavy Rain и Fahrenheit. Истории, галерея и учебный проект на JavaScript.">
+  <title><%= title %> — Quantic Dream</title>
+  <link rel="stylesheet" href="/stylesheets/templatemo-electric-xtra.css">
+  <link rel="stylesheet" href="/stylesheets/cdpr.css">
+  <link rel="stylesheet" href="/stylesheets/qd-project.css">
+</head>
+<body>
+  <a class="skip-link" href="#games">Перейти к играм</a>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div id="particles" aria-hidden="true"></div>
+
+  <nav id="navbar" aria-label="Главное меню">
+    <div class="nav-container">
+      <a href="/#home" class="logo-link" aria-label="QUANTIC DREAM - к началу">
+        <img src="/images/qd-logo.png" width="150" height="63" alt="QUANTIC DREAM">
+        <span class="fan-label">МИРЫ И ИСТОРИИ<br><small>ФАНАТСКИЙ ПРОЕКТ</small></span>
+      </a>
+        <ul class="nav-links" id="navLinks">
+          <% if (typeof nav !== "undefined" && nav && nav.length) { nav.forEach(function (item) { %>
+          <li><a class="nav-link" href="<%= item.href %>"><%= item.title %></a></li>
+          <% }); } %>
+        </ul>
+      <a class="nav-explore" href="/#games">Выбрать историю <span>↗</span></a>
+      <div class="account-actions">
+        <% if (typeof user !== "undefined" && user) { %>
+        <span class="account-name"><%= user.username %></span>
+        <form action="/logout" method="post"><button type="submit" class="account-logout">Выйти</button></form>
+        <% } else { %>
+        <a class="account-login" href="/logreg">Войти</a>
+        <% } %>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main>
+<%- body %>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <img src="/images/qd-logo.png" width="125" height="52" alt="QUANTIC DREAM">
+      <p>Истории, которые остаются с тобой.</p>
+    </div>
+    <div>
+      <p>Учебный фанатский проект · 2026</p>
+      <p>Игры и изображения © QUANTIC DREAM и их правообладатели.</p>
+      <p>Дизайн на основе <a href="https://templatemo.com/tm-596-electric-xtra" target="_blank" rel="noopener">Electric Xtra / TemplateMo ↗</a></p>
+    </div>
+    <a class="back-top" href="/#home" aria-label="Вернуться к началу">↑</a>
+  </footer>
+
+  <dialog id="gameDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" aria-label="Закрыть описание">✕</button>
+    <img id="dialogImage" alt="">
+    <div class="dialog-copy">
+      <span class="eyebrow" id="dialogTag"></span>
+      <h2 id="dialogTitle"></h2>
+      <h3 id="dialogSubtitle"></h3>
+      <p id="dialogText"></p>
+      <p id="dialogDetail"></p>
+      <ul id="dialogFacts"></ul>
+    </div>
+  </dialog>
+  <dialog id="imageDialog" aria-labelledby="imageCaption">
+    <button class="dialog-close" aria-label="Закрыть изображение">✕</button>
+    <img id="largeImage" alt="">
+    <p id="imageCaption"></p>
+  </dialog>
+
+  <script src="/javascripts/games.js"></script>
+  <script>
+    // Данные игр из games.js доступны диалогу как window.QD_GAMES.
+    window.QD_GAMES = typeof games !== "undefined" ? games : [];
+  </script>
+  <script src="/javascripts/cdpr.js"></script>
+</body>
+</html>
