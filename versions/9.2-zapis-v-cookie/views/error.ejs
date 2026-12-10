@@ -1,0 +1,12 @@
+<% layout('./layout/page.ejs') %>
+<section class="section error-section">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">ОШИБКА <%= typeof status !== "undefined" ? status : "" %></p>
+      <h2><em><%= message %></em></h2>
+    </div>
+    <p>Такой страницы нет. Вернись к историям Quantic Dream.</p>
+  </div>
+  <pre class="error-stack"><%= typeof error !== "undefined" && error && error.stack ? error.stack : "" %></pre>
+  <a class="cta-button cta-primary" href="/">На главную <span>↗</span></a>
+</section>
