@@ -1,0 +1,13 @@
+// Пункт console — команды для консоли Mongo (mongosh).
+// Запуск: tools\mongosh\bin\mongosh.exe "mongodb://127.0.0.1:27017/learn"
+
+use learn
+
+show dbs
+db.getName()
+db.getCollectionNames()
+db.games.count()
+db.games.insertOne({ name: "Aurora", color: "white", weight: 450 })
+db.games.count()
+db.dropDatabase()
+show dbs
