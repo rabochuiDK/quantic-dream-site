@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-9_5",
+  "name": "quantic-dream-10_1",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 9.5. Глобальная переменная для навигации",
+  "description": "Quantic Dream — пункт 10.1. Создание страницы регистрации",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",
