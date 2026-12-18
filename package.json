@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-10_7",
+  "name": "quantic-dream-10_8",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 10.7. Функциональность logout",
+  "description": "Quantic Dream — пункт 10.8. Закрытие страниц для незалогиненного пользователя",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",

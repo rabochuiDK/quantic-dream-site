@@ -1,6 +1,7 @@
 var express = require('express');
 var router = express.Router();
 var Cat = require('../models/cat').Cat;
+var checkAuth = require("../middlewares/checkAuth.js");
 
 /* Новый маршрутизатор для адресов, начинающихся с games */
 router.get('/', function (req, res, next) {
@@ -8,7 +9,7 @@ router.get('/', function (req, res, next) {
 });
 
 /* Страница игры */
-router.get("/:nick", async function (req, res, next) {
+router.get("/:nick", checkAuth, async function (req, res, next) {
   var cats = await Cat.find({ nick: req.params.nick });
   console.log(cats);
   if (!cats.length) return next(new Error("Нет такой игры в каталоге Quantic Dream"));
