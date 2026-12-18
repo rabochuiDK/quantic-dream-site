@@ -11,6 +11,7 @@ mongoose.connect(process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/tc2024');
 
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
+var gamesRouter = require('./routes/games');
 
 var app = express();
 
@@ -28,6 +29,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
+app.use('/games', gamesRouter);
 
 app.use(function (req, res, next) {
   next(createError(404));
