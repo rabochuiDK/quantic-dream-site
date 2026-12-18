@@ -8,6 +8,7 @@ var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 var mongoose = require('mongoose');
 mongoose.connect(process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/tc2024');
+var session = require("express-session");
 
 var indexRouter = require('./routes/index');
 var gamesRouter = require('./routes/games');
@@ -25,6 +26,15 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
+
+// Настройка сессии: до объявления роутеров, чтобы сессия существовала при обработке запросов.
+app.use(session({
+  secret: "ThreeCats",
+  cookie: { maxAge: 60 * 1000 },
+  proxy: true,
+  resave: true,
+  saveUninitialized: true,
+}));
 
 app.use('/', indexRouter);
 app.use('/games', gamesRouter);
