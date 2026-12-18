@@ -1,10 +1,13 @@
 // app.js — главный файл приложения.
+// app.js — главный файл приложения.
 
 var createError = require('http-errors');
 var express = require('express');
 var path = require('path');
 var cookieParser = require('cookie-parser');
 var logger = require('morgan');
+var mongoose = require('mongoose');
+mongoose.connect(process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/tc2024');
 
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
@@ -13,7 +16,6 @@ var app = express();
 
 // Подключаем шаблонизатор с поддержкой layout (ejs-locals).
 app.engine('ejs', require('ejs-locals'));
-
 // view engine setup
 app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'ejs');

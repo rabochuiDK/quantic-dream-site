@@ -1,14 +1,13 @@
 {
-  "name": "quantic-dream-7_3",
+  "name": "quantic-dream-8_1",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 7.3. Создание модели данных приложения",
+  "description": "Quantic Dream — пункт 8.1. Подключение базы данных в приложении",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",
     "dev": "node --watch ./bin/www",
-    "seed": "node ./createDB.js",
-    "test": "node ./testMongoose.js"
+    "seed": "node ./createDB.js"
   },
   "dependencies": {
     "cookie-parser": "^1.4.7",
@@ -18,7 +17,7 @@
     "http-errors": "^2.0.0",
     "morgan": "^1.10.0",
     "ejs-locals": "^1.0.2",
-    "mongodb": "^6.12.0",
-    "mongoose": "^8.9.2"
+    "mongoose": "^8.9.2",
+    "mongodb": "^6.12.0"
   }
 }

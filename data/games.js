@@ -18,7 +18,7 @@ module.exports = [
       "Разветвлённый сюжет"
     ],
     "tagline": "Кто решает, что значит быть человеком?",
-    "href": "/games/detroit"
+    "href": "/detroit"
   },
   {
     "id": "heavyrain",
@@ -38,7 +38,7 @@ module.exports = [
       "Множество развилок"
     ],
     "tagline": "Четыре судьбы. Одна тайна.",
-    "href": "/games/heavyr"
+    "href": "/heavyr"
   },
   {
     "id": "beyond",
@@ -58,7 +58,7 @@ module.exports = [
       "Кинематографичный сюжет"
     ],
     "tagline": "Жизнь между двумя мирами",
-    "href": "/games/beyond"
+    "href": "/beyond"
   },
   {
     "id": "fahrenheit",
@@ -78,7 +78,7 @@ module.exports = [
       "Ранний хит студии"
     ],
     "tagline": "Тайна начинается с невозможного",
-    "href": "/games/fahrenheit"
+    "href": "/fahrenheit"
   },
   {
     "id": "underwaves",
@@ -98,6 +98,6 @@ module.exports = [
       "История о переживаниях"
     ],
     "tagline": "Тишина глубин хранит воспоминания",
-    "href": "/games/waves"
+    "href": "/waves"
   }
 ];
