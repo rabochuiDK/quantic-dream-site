@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-4_3",
+  "name": "quantic-dream-4_4",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 4.3. Создание шаблона",
+  "description": "Quantic Dream — пункт 4.4. Установка и подключение ejs-locals",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",
@@ -14,6 +14,7 @@
     "ejs": "^3.1.10",
     "express": "^4.21.2",
     "http-errors": "^2.0.0",
-    "morgan": "^1.10.0"
+    "morgan": "^1.10.0",
+    "ejs-locals": "^1.0.2"
   }
 }

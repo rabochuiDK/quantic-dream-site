@@ -1,4 +1,4 @@
-// Пункт 4.1 учебного пособия: стартовый проект с шаблонизатором EJS
+// app.js — главный файл приложения.
 
 var createError = require('http-errors');
 var express = require('express');
@@ -10,6 +10,9 @@ var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 
 var app = express();
+
+// Подключаем шаблонизатор с поддержкой layout (ejs-locals).
+app.engine('ejs', require('ejs-locals'));
 
 // view engine setup
 app.set('views', path.join(__dirname, 'views'));
