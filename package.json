@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-6_1",
+  "name": "quantic-dream-6_2",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 6.1. Подключение базы данных",
+  "description": "Quantic Dream — пункт 6.2. Создание модуля данных",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",
