@@ -1,31 +1,30 @@
-// Пункт 7.2: явная Schema и собственный метод модели.
 const mongoose = require('mongoose');
-mongoose.connect(process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/testMongoose2026');
+mongoose.connect(process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/testMongoose2024');
 
-var catSchema = new mongoose.Schema({
-  name: { type: String, required: true },
-  created: { type: Date, default: Date.now }
-});
-
-// Собственный метод схемы: вызывается у документа.
-catSchema.methods.meow = function () {
-  return this.name + " сказал мяу";
-};
-
-const Cat = mongoose.model('Cat', catSchema);
+var Cat = require('./models/cat').Cat;
 
 (async function () {
+  // Чтобы файл можно было запускать повторно, чистим тестовую коллекцию.
   await Cat.deleteMany({});
-  const kitty = new Cat({ name: 'Пушок' });
-  await kitty.save();
-  console.log(kitty.meow());
 
-  // Обязательное поле проверяется валидатором.
+  // Проверка валидатора: у модели обязательное поле nick.
   try {
-    await new Cat({}).save();
-    console.log('Сохранилось без имени — валидатор не сработал');
+    await new Cat({ title: "Detroit: Become Human" }).save();
+    console.log("Сохранилось без nick — валидатор не сработал");
   } catch (err) {
-    console.log('Сработал валидатор:', err.message);
+    console.log("Сработал валидатор:", err.message);
   }
+
+  var cat = new Cat({
+    title: "Detroit: Become Human",
+    nick: "detroit",
+    avatar: "/images/detroit.svg",
+    desc: "Детройт 2038 года: андроиды обретают волю."
+  });
+  await cat.save();
+  console.log("Сохранено:", cat.title, "/", cat.nick);
+
+  const all = await Cat.find({}, { _id: 0, __v: 0 });
+  console.log("В коллекции games:", JSON.stringify(all));
   await mongoose.disconnect();
 })();
