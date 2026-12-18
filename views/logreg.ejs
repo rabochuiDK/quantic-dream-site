@@ -17,6 +17,9 @@
         <label for="password">Пароль</label>
         <input id="password" name="password" type="password" placeholder="Пароль" required autocomplete="current-password">
       </div>
+      <% if (typeof error !== "undefined" && error) { %>
+      <div class="alert alert-danger"><%= error %></div>
+      <% } %>
       <button class="cta-button cta-primary" type="submit">Войти <span>↗</span></button>
     </form>
     <p class="source-note">Пароль хранится в базе только как хеш с солью — открытого пароля в базе нет.</p>
