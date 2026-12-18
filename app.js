@@ -9,6 +9,7 @@ var logger = require('morgan');
 var mongoose = require('mongoose');
 mongoose.connect(process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/tc2024');
 var session = require("express-session");
+var MongoStore = require("connect-mongo");
 
 var indexRouter = require('./routes/index');
 var gamesRouter = require('./routes/games');
@@ -34,6 +35,7 @@ app.use(session({
   proxy: true,
   resave: true,
   saveUninitialized: true,
+  store: MongoStore.create({ mongoUrl: process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/tc2024' })
 }));
 
 app.use('/', indexRouter);
