@@ -1,10 +1,11 @@
 var express = require('express');
 var router = express.Router();
+var Cat = require('../models/cat').Cat;
 
-var GAMES = require('../data/games');
 /* GET home page. */
-router.get('/', function (req, res, next) {
-  res.render('index', { title: 'Интерактивные истории', games: GAMES });
+router.get('/', async function (req, res, next) {
+  var games = await Cat.find({}).sort({ year: 1 });
+  res.render('index', { title: 'Интерактивные истории', games: games });
 });
 
 module.exports = router;

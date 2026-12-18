@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-8_2",
+  "name": "quantic-dream-8_3",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 8.2. Обработка параметра в адресе",
+  "description": "Quantic Dream — пункт 8.3. Извлечение данных из базы",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",
