@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-10_2",
+  "name": "quantic-dream-10_3",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 10.2. Создание модели User",
+  "description": "Quantic Dream — пункт 10.3. Подготовка данных для передачи на сервер",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",
