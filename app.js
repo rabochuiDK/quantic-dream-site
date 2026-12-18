@@ -46,6 +46,7 @@ app.use(function (req, res, next) {
 
 // Глобальная переменная nav: меню строится по данным из базы (пункт 9.5).
 app.use(require("./middlewares/createMenu.js"));
+app.use(require("./middlewares/createUser.js"));
 app.use('/', indexRouter);
 app.use('/games', gamesRouter);
 

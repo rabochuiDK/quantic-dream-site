@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-10_4",
+  "name": "quantic-dream-10_5",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 10.4. Логика пользователя",
+  "description": "Quantic Dream — пункт 10.5. Глобальная переменная user",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",

@@ -10,6 +10,13 @@
       <a class="cta-button cta-primary" href="#games">Исследовать игры <span>↗</span></a>
       <a class="quiet-link" href="#worlds">Выбрать свою вселенную <span>↓</span></a>
     </div>
+    <p class="hero-greeting">
+      <% if (typeof user !== "undefined" && user) { %>
+      Привет, <strong><%= user.username %></strong> · все страницы открыты
+      <% } else { %>
+      <a href="/logreg">Войди</a>, чтобы открыть страницы игр
+      <% } %>
+    </p>
   </div>
   <div class="hero-bottom">
     <span>01 / ВХОД В МИР</span>

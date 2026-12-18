@@ -28,7 +28,14 @@
           <% }); } %>
         </ul>
       <a class="nav-explore" href="/#games">Выбрать историю <span>↗</span></a>
-      <div class="account-actions"><a class="account-login" href="/logreg">Войти</a></div>
+      <div class="account-actions">
+        <% if (typeof user !== "undefined" && user) { %>
+        <span class="account-name"><%= user.username %></span>
+        <form action="/logout" method="post"><button type="submit" class="account-logout">Выйти</button></form>
+        <% } else { %>
+        <a class="account-login" href="/logreg">Войти</a>
+        <% } %>
+      </div>
       <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Открыть меню"><span></span><span></span><span></span></button>
     </div>
   </nav>
