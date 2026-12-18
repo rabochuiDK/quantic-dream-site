@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-9_1",
+  "name": "quantic-dream-9_2",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 9.1. Установка express-session и настройка cookie",
+  "description": "Quantic Dream — пункт 9.2. Команда записи в cookie",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",
