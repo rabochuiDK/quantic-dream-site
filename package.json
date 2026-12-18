@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-7_1",
+  "name": "quantic-dream-7_2",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 7.1. ORM Mongoose",
+  "description": "Quantic Dream — пункт 7.2. Создание схемы",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",

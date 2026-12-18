@@ -1,14 +1,31 @@
-// Пункт 7.1: знакомство с mongoose — модель объявлена прямо в скрипте.
+// Пункт 7.2: явная Schema и собственный метод модели.
 const mongoose = require('mongoose');
 mongoose.connect(process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/testMongoose2026');
 
-var schema = mongoose.Schema({ name: String });
+var catSchema = new mongoose.Schema({
+  name: { type: String, required: true },
+  created: { type: Date, default: Date.now }
+});
 
-schema.methods.meow = function () {
-  console.log(this.name + " сказал мяу");
+// Собственный метод схемы: вызывается у документа.
+catSchema.methods.meow = function () {
+  return this.name + " сказал мяу";
 };
 
-const Cat = mongoose.model('Cat', schema);
+const Cat = mongoose.model('Cat', catSchema);
 
-const kitty = new Cat({ name: 'Пушок' });
-kitty.save().then(() => kitty.meow()).then(() => mongoose.disconnect());
+(async function () {
+  await Cat.deleteMany({});
+  const kitty = new Cat({ name: 'Пушок' });
+  await kitty.save();
+  console.log(kitty.meow());
+
+  // Обязательное поле проверяется валидатором.
+  try {
+    await new Cat({}).save();
+    console.log('Сохранилось без имени — валидатор не сработал');
+  } catch (err) {
+    console.log('Сработал валидатор:', err.message);
+  }
+  await mongoose.disconnect();
+})();
