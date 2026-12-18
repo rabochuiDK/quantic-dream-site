@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-4_2",
+  "name": "quantic-dream-4_3",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 4.2. Маршрутизатор",
+  "description": "Quantic Dream — пункт 4.3. Создание шаблона",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",

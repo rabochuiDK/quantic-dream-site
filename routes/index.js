@@ -8,10 +8,18 @@ router.get('/', function (req, res, next) {
   res.render('index', { title: 'Интерактивные истории', games: GAMES });
 });
 
-/* Отдельные адреса игр: пока отвечают текстом, шаблон появится в пункте 4.3. */
+/* Страницы игр: один шаблон game.ejs на все пять игр. */
 GAMES.forEach(function (game) {
   router.get('/' + game.nick, function (req, res, next) {
-    res.send(game.title + ' — ' + game.genre + ', ' + game.year + '. ' + game.desc);
+    res.render('game', {
+      title: game.title,
+      picture: game.image,
+      desc: game.desc,
+      genre: game.genre,
+      year: game.year,
+      detail: game.detail,
+      facts: game.facts
+    });
   });
 });
 
