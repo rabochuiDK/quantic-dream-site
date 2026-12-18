@@ -12,6 +12,7 @@ router.get('/', function (req, res, next) {
 GAMES.forEach(function (game) {
   router.get('/' + game.nick, function (req, res, next) {
     res.render('game', {
+      games: GAMES,
       title: game.title,
       picture: game.image,
       desc: game.desc,

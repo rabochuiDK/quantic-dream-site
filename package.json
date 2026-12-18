@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-5_1",
+  "name": "quantic-dream-5_2",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 5.1. Подключение Bootstrap",
+  "description": "Quantic Dream — пункт 5.2. Навигационное меню",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",

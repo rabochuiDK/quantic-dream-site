@@ -25,7 +25,9 @@
       </a>
       <ul class="nav-links" id="navLinks">
         <li><a class="nav-link" href="/#worlds">Вселенные</a></li>
-        <li><a class="nav-link" href="/#games">Игры</a></li>
+        <% (games || []).forEach(function (g) { %>
+        <li><a class="nav-link" href="/<%= g.nick %>"><%= g.title %></a></li>
+        <% }); %>
         <li><a class="nav-link" href="/#gallery">Обложки</a></li>
         <li><a class="nav-link" href="/#screenshots">Скриншоты</a></li>
         <li><a class="nav-link" href="/#about">О студии</a></li>
