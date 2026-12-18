@@ -23,11 +23,9 @@
         <span class="fan-label">МИРЫ И ИСТОРИИ<br><small>ФАНАТСКИЙ ПРОЕКТ</small></span>
       </a>
         <ul class="nav-links" id="navLinks">
-          <li><a class="nav-link" href="#worlds">Вселенные</a></li>
-          <li><a class="nav-link" href="#games">Игры</a></li>
-          <li><a class="nav-link" href="#gallery">Обложки</a></li>
-          <li><a class="nav-link" href="#screenshots">Скриншоты</a></li>
-          <li><a class="nav-link" href="#about">О студии</a></li>
+          <% if (typeof nav !== "undefined" && nav && nav.length) { nav.forEach(function (item) { %>
+          <li><a class="nav-link" href="<%= item.href %>"><%= item.title %></a></li>
+          <% }); } %>
         </ul>
       <a class="nav-explore" href="/#games">Выбрать историю <span>↗</span></a>
       <div class="account-actions"><a class="account-login" href="/logreg">Войти</a></div>
