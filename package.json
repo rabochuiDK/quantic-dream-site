@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-8_3",
+  "name": "quantic-dream-8_4",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 8.3. Извлечение данных из базы",
+  "description": "Quantic Dream — пункт 8.4. Переключение адресов и чистка кода",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",
