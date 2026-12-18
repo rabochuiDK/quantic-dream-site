@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-10_3",
+  "name": "quantic-dream-10_4",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 10.3. Подготовка данных для передачи на сервер",
+  "description": "Quantic Dream — пункт 10.4. Логика пользователя",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",

@@ -1,5 +1,6 @@
 var express = require('express');
 var router = express.Router();
+var User = require('../models/user').User;
 var Cat = require('../models/cat').Cat;
 
 /* GET home page. */
@@ -8,17 +9,31 @@ router.get('/', async function (req, res, next) {
   res.render('index', { title: 'Интерактивные истории', games: games, counter: req.session.counter });
 });
 
+/* GET страница регистрации и входа. */
+router.get('/logreg', function (req, res, next) {
+  res.render('logreg', { title: 'Вход' });
+});
+
 /* POST страница регистрации и входа. */
-router.post('/logreg', function (req, res, next) {
+router.post('/logreg', async function (req, res, next) {
   var username = req.body.username;
   var password = req.body.password;
   console.log(username);
   console.log(password);
-  res.render('logreg', { title: 'Вход' });
-});
-
-/* GET страница регистрации и входа. */
-router.get('/logreg', function (req, res, next) {
+  var users = await User.find({ username: username });
+  console.log(users);
+  if (!users.length) {
+    // Пользователя нет — создаём его и сразу авторизуем.
+    var user = new User({ username: username, password: password });
+    await user.save();
+    req.session.user_id = user._id;
+    return res.redirect('/');
+  }
+  var foundUser = users[0];
+  if (foundUser.checkPassword(password)) {
+    req.session.user_id = foundUser._id;
+    return res.redirect('/');
+  }
   res.render('logreg', { title: 'Вход' });
 });
 
