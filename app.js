@@ -38,6 +38,12 @@ app.use(session({
   store: MongoStore.create({ mongoUrl: process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/tc2024' })
 }));
 
+// Счётчик посещений страниц: значение живёт в сессии.
+app.use(function (req, res, next) {
+  req.session.counter = req.session.counter + 1 || 1;
+  next();
+});
+
 app.use('/', indexRouter);
 app.use('/games', gamesRouter);
 

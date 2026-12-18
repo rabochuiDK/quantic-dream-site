@@ -5,7 +5,7 @@ var Cat = require('../models/cat').Cat;
 /* GET home page. */
 router.get('/', async function (req, res, next) {
   var games = await Cat.find({}).sort({ year: 1 });
-  res.render('index', { title: 'Интерактивные истории', games: games });
+  res.render('index', { title: 'Интерактивные истории', games: games, counter: req.session.counter });
 });
 
 module.exports = router;

@@ -1,8 +1,8 @@
 {
-  "name": "quantic-dream-9_3",
+  "name": "quantic-dream-9_4",
   "version": "1.0.0",
   "private": true,
-  "description": "Quantic Dream — пункт 9.3. Сохранение session в MongoDB",
+  "description": "Quantic Dream — пункт 9.4. Счётчик посещения страниц",
   "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",
